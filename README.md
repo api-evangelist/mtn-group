@@ -92,7 +92,6 @@ Everything profiled for MTN Group is published on APIs.io rather than in this re
 - [MTN Group Balance Management API](https://apis.io/apis/mtn-group/mtn-group-balance-management-api/) — The Balance Management API from MTN Group — 1 operation(s) for balance management.
 - [MTN Group Balance Transfer API](https://apis.io/apis/mtn-group/mtn-group-balancetransfer-api/) — The BalanceTransfer API from MTN Group — 1 operation(s) for balancetransfer.
 - [MTN Group Banktech API](https://apis.io/apis/mtn-group/mtn-group-banktech-api/) — The banktech API from MTN Group — 1 operation(s) for banktech.
-- [MTN Group Callback API](https://apis.io/apis/mtn-group/mtn-group-callback-api/) — The Callback API from MTN Group — 2 operation(s) for callback.
 - [MTN Group Callmeback API](https://apis.io/apis/mtn-group/mtn-group-callmeback-api/) — The Callmeback API from MTN Group — 1 operation(s) for callmeback.
 - [MTN Group callmeback with geographicLocation API](https://apis.io/apis/mtn-group/mtn-group-callmeback-with-geographiclocation-api/) — The callmeback with geographicLocation API from MTN Group — 1 operation(s) for callmeback with geographiclocation.
 - [MTN Group Cancel Customer PreApproval API](https://apis.io/apis/mtn-group/mtn-group-cancel-customer-preapproval-api/) — The Cancel Customer PreApproval API from MTN Group — 1 operation(s) for cancel customer preapproval.
@@ -107,14 +106,12 @@ Everything profiled for MTN Group is published on APIs.io rather than in this re
 - [MTN Group Content Push API](https://apis.io/apis/mtn-group/mtn-group-content-push-api/) — The Content Push API from MTN Group — 2 operation(s) for content push.
 - [MTN Group Create Customer API](https://apis.io/apis/mtn-group/mtn-group-create-customer-api/) — The Create Customer API from MTN Group — 1 operation(s) for create customer.
 - [MTN Group Create Customer PreApproval API](https://apis.io/apis/mtn-group/mtn-group-create-customer-preapproval-api/) — The Create Customer PreApproval API from MTN Group — 1 operation(s) for create customer preapproval.
-- [MTN Group Customer API](https://apis.io/apis/mtn-group/mtn-group-customer-api/) — The Customer API from MTN Group — 10 operation(s) for customer.
 - [MTN Group Customer Attribute API](https://apis.io/apis/mtn-group/mtn-group-customer-attribute-api/) — The Customer Attribute API from MTN Group — 1 operation(s) for customer attribute.
 - [MTN Group Customer Characteristics API](https://apis.io/apis/mtn-group/mtn-group-customer-characteristics-api/) — The Customer Characteristics API from MTN Group — 1 operation(s) for customer characteristics.
 - [MTN Group Customer KYC API](https://apis.io/apis/mtn-group/mtn-group-customer-kyc-api/) — The Customer KYC API from MTN Group — 7 operation(s) for customer kyc.
 - [MTN Group Customer Mobile Carrier Data API](https://apis.io/apis/mtn-group/mtn-group-customer-mobile-carrier-data-api/) — The Customer Mobile Carrier Data API from MTN Group — 2 operation(s) for customer mobile carrier data.
 - [MTN Group Customer Promotion API](https://apis.io/apis/mtn-group/mtn-group-customer-promotion-api/) — The Customer Promotion API from MTN Group — 3 operation(s) for customer promotion.
 - [MTN Group Customer Bill On Demand API](https://apis.io/apis/mtn-group/mtn-group-customerbillondemand-api/) — The customerBillOnDemand API from MTN Group — 2 operation(s) for customerbillondemand.
-- [MTN Group Customers API](https://apis.io/apis/mtn-group/mtn-group-customers-api/) — The Customers API from MTN Group — 21 operation(s) for customers.
 - [MTN Group Customer Transfer Service API](https://apis.io/apis/mtn-group/mtn-group-customertransferservice-api/) — The CustomerTransferService API from MTN Group — 3 operation(s) for customertransferservice.
 - [MTN Group Deactivation API](https://apis.io/apis/mtn-group/mtn-group-deactivation-api/) — The Deactivation API from MTN Group — 1 operation(s) for deactivation.
 - [MTN Group Debit API](https://apis.io/apis/mtn-group/mtn-group-debit-api/) — The Debit API from MTN Group — 1 operation(s) for debit.
@@ -123,7 +120,6 @@ Everything profiled for MTN Group is published on APIs.io rather than in this re
 - [MTN Group Document API](https://apis.io/apis/mtn-group/mtn-group-document-api/) — The document API from MTN Group — 2 operation(s) for document.
 - [MTN Group Employee Leaves API](https://apis.io/apis/mtn-group/mtn-group-employee-leaves-api/) — The Employee Leaves API from MTN Group — 1 operation(s) for employee leaves.
 - [MTN Group Event API](https://apis.io/apis/mtn-group/mtn-group-event-api/) — The event API from MTN Group — 2 operation(s) for event.
-- [MTN Group events subscription API](https://apis.io/apis/mtn-group/mtn-group-events-subscription-api/) — The events subscription API from MTN Group — 2 operation(s) for events subscription.
 - [MTN Group GENEYSIS EEC TOKENS API](https://apis.io/apis/mtn-group/mtn-group-geneysis-eec-tokens-api/) — The GENEYSIS-EEC-TOKENS API from MTN Group — 1 operation(s) for geneysis-eec-tokens.
 - [MTN Group Get access token API](https://apis.io/apis/mtn-group/mtn-group-get-access-token-api/) — The Get access token API from MTN Group — 1 operation(s) for get access token.
 - [MTN Group Hub API](https://apis.io/apis/mtn-group/mtn-group-hub-api/) — The hub API from MTN Group — 2 operation(s) for hub.
@@ -140,7 +136,6 @@ Everything profiled for MTN Group is published on APIs.io rather than in this re
 - [MTN Group Mo Mo API](https://apis.io/apis/mtn-group/mtn-group-momo-api/) — The MoMo API from MTN Group — 1 operation(s) for momo.
 - [MTN Group Monitor API](https://apis.io/apis/mtn-group/mtn-group-monitor-api/) — The monitor API from MTN Group — 2 operation(s) for monitor.
 - [MTN Group Netflix Integration Controller API](https://apis.io/apis/mtn-group/mtn-group-netflix-integration-controller-api/) — The netflix-integration-controller API from MTN Group — 4 operation(s) for netflix-integration-controller.
-- [MTN Group notification listeners (client side) API](https://apis.io/apis/mtn-group/mtn-group-notification-listeners-client-side-api/) — The notification listeners (client side) API from MTN Group — 15 operation(s) for notification listeners (client side).
 - [MTN Group Notifications API](https://apis.io/apis/mtn-group/mtn-group-notifications-api/) — Send Notifications
 - [MTN Group Number Recycle Service API](https://apis.io/apis/mtn-group/mtn-group-numberrecycleservice-api/) — The NumberRecycleService API from MTN Group — 1 operation(s) for numberrecycleservice.
 - [MTN Group Organization API](https://apis.io/apis/mtn-group/mtn-group-organization-api/) — The organization API from MTN Group — 2 operation(s) for organization.
@@ -170,7 +165,6 @@ Everything profiled for MTN Group is published on APIs.io rather than in this re
 - [MTN Group Receiving SMS API](https://apis.io/apis/mtn-group/mtn-group-receiving-sms-api/) — The Receiving SMS API from MTN Group — 1 operation(s) for receiving sms.
 - [MTN Group Reference Data Operations API](https://apis.io/apis/mtn-group/mtn-group-reference-data-operations-api/) — The Reference Data Operations API from MTN Group — 3 operation(s) for reference data operations.
 - [MTN Group Refund API](https://apis.io/apis/mtn-group/mtn-group-refund-api/) — The Refund API from MTN Group — 1 operation(s) for refund.
-- [MTN Group Registration API](https://apis.io/apis/mtn-group/mtn-group-registration-api/) — The Registration API from MTN Group — 7 operation(s) for registration.
 - [MTN Group Reporting API](https://apis.io/apis/mtn-group/mtn-group-reporting-api/) — The Reporting API from MTN Group — 1 operation(s) for reporting.
 - [MTN Group Resource API](https://apis.io/apis/mtn-group/mtn-group-resource-api/) — The resource API from MTN Group — 2 operation(s) for resource.
 - [MTN Group Resource Function API](https://apis.io/apis/mtn-group/mtn-group-resourcefunction-api/) — The ResourceFunction API from MTN Group — 1 operation(s) for resourcefunction.
@@ -186,7 +180,6 @@ Everything profiled for MTN Group is published on APIs.io rather than in this re
 - [MTN Group SIM Swap API](https://apis.io/apis/mtn-group/mtn-group-sim-swap-api-api/) — The SIM Swap API API from MTN Group — 1 operation(s) for sim swap api.
 - [MTN Group Sim Swap API](https://apis.io/apis/mtn-group/mtn-group-sim-swap-api/) — The Sim Swap API from MTN Group — 2 operation(s) for sim swap.
 - [MTN Group Sim Management Service API](https://apis.io/apis/mtn-group/mtn-group-simmanagementservice-api/) — The SimManagementService API from MTN Group — 11 operation(s) for simmanagementservice.
-- [MTN Group Status API](https://apis.io/apis/mtn-group/mtn-group-status-api/) — The status API from MTN Group — 3 operation(s) for status.
 - [MTN Group Submit Withdrawal Request API](https://apis.io/apis/mtn-group/mtn-group-submit-withdrawal-request-api/) — The Submit Withdrawal Request API from MTN Group — 1 operation(s) for submit withdrawal request.
 - [MTN Group Subscriber Attributes Controller API](https://apis.io/apis/mtn-group/mtn-group-subscriber-attributes-controller-api/) — Subscriber Attributes Controller
 - [MTN Group Subscriber Type API](https://apis.io/apis/mtn-group/mtn-group-subscriber-type-api/) — The Subscriber Type API from MTN Group — 1 operation(s) for subscriber type.
@@ -211,14 +204,21 @@ Everything profiled for MTN Group is published on APIs.io rather than in this re
 - [MTN Group Validate using QnA API](https://apis.io/apis/mtn-group/mtn-group-validate-using-qna-api/) — The Validate using QnA API from MTN Group — 2 operation(s) for validate using qna.
 - [MTN Group VAS Services API](https://apis.io/apis/mtn-group/mtn-group-vas-services-api/) — The VAS Services API from MTN Group — 5 operation(s) for vas services.
 - [MTN Group Verify a Partner's FInancial Resources API](https://apis.io/apis/mtn-group/mtn-group-verify-a-partner-s-financial-resources-api/) — The Verify a Partner's FInancial Resources API from MTN Group — 1 operation(s) for verify a partner's financial resources.
-- [MTN Group Channel Service API](https://apis.io/apis/mtn-group/mtn-group-channel-service-api/) — The Channel Service API from MTN Group — 1 operation(s) for channel service.
-- [MTN Group Customer Bill API](https://apis.io/apis/mtn-group/mtn-group-customer-bill-api/) — The Customer Bill API from MTN Group — 2 operation(s) for customer bill.
-- [MTN Group Financial Account API](https://apis.io/apis/mtn-group/mtn-group-financial-account-api/) — The Financial Account API from MTN Group — 4 operation(s) for financial account.
-- [MTN Group Fraud Management API](https://apis.io/apis/mtn-group/mtn-group-fraud-management-api/) — The Fraud Management API from MTN Group — 2 operation(s) for fraud management.
-- [MTN Group Get Info API](https://apis.io/apis/mtn-group/mtn-group-get-info-api/) — The Get Info API from MTN Group — 1 operation(s) for get info.
-- [MTN Group Order Fulfillment API](https://apis.io/apis/mtn-group/mtn-group-order-fulfillment-api/) — The Order Fulfillment API from MTN Group — 1 operation(s) for order fulfillment.
-- [MTN Group Service Order API](https://apis.io/apis/mtn-group/mtn-group-service-order-api/) — The Service Order API from MTN Group — 2 operation(s) for service order.
-- [MTN Group Shopping Cart API](https://apis.io/apis/mtn-group/mtn-group-shopping-cart-api/) — The Shopping Cart API from MTN Group — 6 operation(s) for shopping cart.
+- [MTN Group Callback API](https://apis.io/apis/mtn-group/mtn-group-callback-api/) — The Callback API from MTN Group, for callback.
+- [MTN Group Channel Service API](https://apis.io/apis/mtn-group/mtn-group-channel-service-api/) — The Channel Service API from MTN Group, for channel service.
+- [MTN Group Customer API](https://apis.io/apis/mtn-group/mtn-group-customer-api/) — The Customer API from MTN Group, for customer.
+- [MTN Group Customer Bill API](https://apis.io/apis/mtn-group/mtn-group-customer-bill-api/) — The Customer Bill API from MTN Group, for customer bill.
+- [MTN Group Customers API](https://apis.io/apis/mtn-group/mtn-group-customers-api/) — The Customers API from MTN Group, for customers.
+- [MTN Group events subscription API](https://apis.io/apis/mtn-group/mtn-group-events-subscription-api/) — The events subscription API from MTN Group, for events subscription.
+- [MTN Group Financial Account API](https://apis.io/apis/mtn-group/mtn-group-financial-account-api/) — The Financial Account API from MTN Group, for financial account.
+- [MTN Group Fraud Management API](https://apis.io/apis/mtn-group/mtn-group-fraud-management-api/) — The Fraud Management API from MTN Group, for fraud management.
+- [MTN Group Get Info API](https://apis.io/apis/mtn-group/mtn-group-get-info-api/) — The Get Info API from MTN Group, for get info.
+- [MTN Group notification listeners (client side) API](https://apis.io/apis/mtn-group/mtn-group-notification-listeners-client-side-api/) — The notification listeners (client side) API from MTN Group, for notification listeners (client side).
+- [MTN Group Order Fulfillment API](https://apis.io/apis/mtn-group/mtn-group-order-fulfillment-api/) — The Order Fulfillment API from MTN Group, for order fulfillment.
+- [MTN Group Registration API](https://apis.io/apis/mtn-group/mtn-group-registration-api/) — The Registration API from MTN Group, for registration.
+- [MTN Group Service Order API](https://apis.io/apis/mtn-group/mtn-group-service-order-api/) — The Service Order API from MTN Group, for service order.
+- [MTN Group Shopping Cart API](https://apis.io/apis/mtn-group/mtn-group-shopping-cart-api/) — The Shopping Cart API from MTN Group, for shopping cart.
+- [MTN Group Status API](https://apis.io/apis/mtn-group/mtn-group-status-api/) — The Status API from MTN Group, for status.
 
 ### Published properties
 
@@ -240,7 +240,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Mtn Group Agentic Access](https://apis.io/agentic-access/mtn-group/mtn-group-agentic-access/)
+- [MTN Group Agentic Access](https://apis.io/agentic-access/mtn-group/mtn-group-agentic-access/)
+
+#### JSON Schema (173)
+
+The data models the API reads and writes.
+
+- [AccountDecisioningDetails](https://apis.io/schemas/mtn-group/mtn-group-account-decisioning-details/)
+- [AccountStatusResponse](https://apis.io/schemas/mtn-group/mtn-group-account-status-response/)
+- [ActivateTokenRequest](https://apis.io/schemas/mtn-group/mtn-group-activate-token-request/)
+- [Add_User](https://apis.io/schemas/mtn-group/mtn-group-add-user/)
+- [Add_User_Response](https://apis.io/schemas/mtn-group/mtn-group-add-user-response/)
+- [Admin_Suspend](https://apis.io/schemas/mtn-group/mtn-group-admin-suspend/)
+- [Admin_Suspend_Response](https://apis.io/schemas/mtn-group/mtn-group-admin-suspend-response/)
+- [AffordabilityRequest](https://apis.io/schemas/mtn-group/mtn-group-affordability-request/)
+- [Agent](https://apis.io/schemas/mtn-group/mtn-group-agent/)
+- [agentFLAG](https://apis.io/schemas/mtn-group/mtn-group-agent-flag/)
+- [AgentLinks](https://apis.io/schemas/mtn-group/mtn-group-agent-links/)
+- [ApiResponse](https://apis.io/schemas/mtn-group/mtn-group-api-response/)
+- [APIResponse](https://apis.io/schemas/mtn-group/mtn-group-apiresponse/)
+- [ApplicationRequest](https://apis.io/schemas/mtn-group/mtn-group-application-request/)
+- [ApplicationResponse](https://apis.io/schemas/mtn-group/mtn-group-application-response/)
+- [AppliedCustomerBillingRate](https://apis.io/schemas/mtn-group/mtn-group-applied-customer-billing-rate/)
+- [AuthResponse](https://apis.io/schemas/mtn-group/mtn-group-auth-response/)
+- [ayoSummaryResponse](https://apis.io/schemas/mtn-group/mtn-group-ayo-summary-response/)
+- [BalanceTopUpRequest](https://apis.io/schemas/mtn-group/mtn-group-balance-top-up-request/)
+- [BalanceTopUpResponse](https://apis.io/schemas/mtn-group/mtn-group-balance-top-up-response/)
+- [BalanceTransferBody](https://apis.io/schemas/mtn-group/mtn-group-balance-transfer-body/)
+- [bankDetails](https://apis.io/schemas/mtn-group/mtn-group-bank-details/)
+- [BasicKYCRequestData](https://apis.io/schemas/mtn-group/mtn-group-basic-kycrequest-data/)
+- [BokuCallback](https://apis.io/schemas/mtn-group/mtn-group-boku-callback/)
+- [BokuCallbackResponse](https://apis.io/schemas/mtn-group/mtn-group-boku-callback-response/)
+- …and 148 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Mtn Group Context](https://apis.io/jsonld/mtn-group/mtn-group-context/)
 
 #### Collections (107)
 
@@ -277,45 +314,51 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Mtn Group Account Decisioning Overlay](https://apis.io/overlays/mtn-group/mtn-group-account-decisioning-overlay/)
-- [Mtn Group Account Management Coe Overlay](https://apis.io/overlays/mtn-group/mtn-group-account-management-coe-overlay/)
-- [Mtn Group Advertising V2 Overlay](https://apis.io/overlays/mtn-group/mtn-group-advertising-v2-overlay/)
-- [Mtn Group Agent Profile Overlay](https://apis.io/overlays/mtn-group/mtn-group-agent-profile-overlay/)
-- [Mtn Group Ayo Preapproval Overlay](https://apis.io/overlays/mtn-group/mtn-group-ayo-preapproval-overlay/)
-- [Mtn Group Ayoaccountholderinfo Overlay](https://apis.io/overlays/mtn-group/mtn-group-ayoaccountholderinfo-overlay/)
-- [Mtn Group Balance Management V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-balance-management-v1-overlay/)
-- [Mtn Group Bss Tt Oauth V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-bss-tt-oauth-v1-overlay/)
-- [Mtn Group Callmeback V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-callmeback-v1-overlay/)
-- [Mtn Group Callmeback V2 Overlay](https://apis.io/overlays/mtn-group/mtn-group-callmeback-v2-overlay/)
-- [Mtn Group Communication Management V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-communication-management-v1-overlay/)
-- [Mtn Group Content Push Overlay](https://apis.io/overlays/mtn-group/mtn-group-content-push-overlay/)
-- [Mtn Group Customer Account Management V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-account-management-v1-overlay/)
-- [Mtn Group Customer Billing Token V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-billing-token-v1-overlay/)
-- [Mtn Group Customer Data Transfer Ng Prod Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-data-transfer-ng-prod-overlay/)
-- [Mtn Group Customer Delivery Booking Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-delivery-booking-overlay/)
-- [Mtn Group Customer Identification V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-identification-v1-overlay/)
-- [Mtn Group Customer Kyc Verification Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-kyc-verification-overlay/)
-- [Mtn Group Customer Loyalty Management Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-loyalty-management-overlay/)
-- [Mtn Group Customer Management Coe Za Preprod Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-management-coe-za-preprod-overlay/)
-- [Mtn Group Customer Management Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-management-overlay/)
-- [Mtn Group Customer Pin Management V2 Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-pin-management-v2-overlay/)
-- [Mtn Group Customer Promotion Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-promotion-overlay/)
-- [Mtn Group Customer Survey Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-survey-overlay/)
-- [Mtn Group Device Swap V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-device-swap-v1-overlay/)
+- [MTN Group Account Decisioning Overlay](https://apis.io/overlays/mtn-group/mtn-group-account-decisioning-overlay/)
+- [MTN Group Account Management Coe Overlay](https://apis.io/overlays/mtn-group/mtn-group-account-management-coe-overlay/)
+- [MTN Group Advertising V2 Overlay](https://apis.io/overlays/mtn-group/mtn-group-advertising-v2-overlay/)
+- [MTN Group Agent Profile Overlay](https://apis.io/overlays/mtn-group/mtn-group-agent-profile-overlay/)
+- [MTN Group Ayo Preapproval Overlay](https://apis.io/overlays/mtn-group/mtn-group-ayo-preapproval-overlay/)
+- [MTN Group Ayoaccountholderinfo Overlay](https://apis.io/overlays/mtn-group/mtn-group-ayoaccountholderinfo-overlay/)
+- [MTN Group Balance Management V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-balance-management-v1-overlay/)
+- [MTN Group Bss Tt Oauth V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-bss-tt-oauth-v1-overlay/)
+- [MTN Group Callmeback V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-callmeback-v1-overlay/)
+- [MTN Group Callmeback V2 Overlay](https://apis.io/overlays/mtn-group/mtn-group-callmeback-v2-overlay/)
+- [MTN Group Communication Management V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-communication-management-v1-overlay/)
+- [MTN Group Content Push Overlay](https://apis.io/overlays/mtn-group/mtn-group-content-push-overlay/)
+- [MTN Group Customer Account Management V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-account-management-v1-overlay/)
+- [MTN Group Customer Billing Token V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-billing-token-v1-overlay/)
+- [MTN Group Customer Data Transfer Ng Prod Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-data-transfer-ng-prod-overlay/)
+- [MTN Group Customer Delivery Booking Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-delivery-booking-overlay/)
+- [MTN Group Customer Identification V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-identification-v1-overlay/)
+- [MTN Group Customer Kyc Verification Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-kyc-verification-overlay/)
+- [MTN Group Customer Loyalty Management Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-loyalty-management-overlay/)
+- [MTN Group Customer Management Coe Za Preprod Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-management-coe-za-preprod-overlay/)
+- [MTN Group Customer Management Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-management-overlay/)
+- [MTN Group Customer Pin Management V2 Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-pin-management-v2-overlay/)
+- [MTN Group Customer Promotion Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-promotion-overlay/)
+- [MTN Group Customer Survey Overlay](https://apis.io/overlays/mtn-group/mtn-group-customer-survey-overlay/)
+- [MTN Group Device Swap V1 Overlay](https://apis.io/overlays/mtn-group/mtn-group-device-swap-v1-overlay/)
 - …and 90 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [MTN Group API Rules](https://apis.io/rules/mtn-group/mtn-group-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Mtn Group Authentication](https://apis.io/security/mtn-group/mtn-group-authentication/)
-- [Mtn Group Domain Security](https://apis.io/security/mtn-group/mtn-group-domain-security/)
+- [MTN Group Authentication](https://apis.io/security/mtn-group/mtn-group-authentication/)
+- [MTN Group Domain Security](https://apis.io/security/mtn-group/mtn-group-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Mtn Group Scopes](https://apis.io/scopes/mtn-group/mtn-group-scopes/)
+- [MTN Group Scopes](https://apis.io/scopes/mtn-group/mtn-group-scopes/)
 
 ## Where to find this API
 
@@ -334,18 +377,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 55.7** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 54.0 |
-| Contract governance | 18.2 |
-| Operational transparency | 18.4 |
+| Contract quality | 55.4 |
+| Contract governance | 31.8 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 66.1 |
-| Access clarity | 34.2 |
+| Access clarity | 42.6 |
 
-**Agent readiness 36.5** — agent-ready
+**Agent readiness 38.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -356,9 +399,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | documented (partial credit) |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -370,8 +413,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 40.0** — Telecommunications
+**Regulatory alignment 35.0** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mtn-group/](https://apis.io/providers/mtn-group/).
 
