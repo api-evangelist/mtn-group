@@ -242,12 +242,14 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [MTN Group Agentic Access](https://apis.io/agentic-access/mtn-group/mtn-group-agentic-access/)
 
-#### JSON Schema (173)
+#### JSON Schema (285)
 
 The data models the API reads and writes.
 
 - [AccountDecisioningDetails](https://apis.io/schemas/mtn-group/mtn-group-account-decisioning-details/)
 - [AccountStatusResponse](https://apis.io/schemas/mtn-group/mtn-group-account-status-response/)
+- [AccountholderStatus](https://apis.io/schemas/mtn-group/mtn-group-accountholder-status/)
+- [ActHLRfresh](https://apis.io/schemas/mtn-group/mtn-group-act-hlrfresh/)
 - [ActivateTokenRequest](https://apis.io/schemas/mtn-group/mtn-group-activate-token-request/)
 - [Add_User](https://apis.io/schemas/mtn-group/mtn-group-add-user/)
 - [Add_User_Response](https://apis.io/schemas/mtn-group/mtn-group-add-user-response/)
@@ -262,16 +264,14 @@ The data models the API reads and writes.
 - [ApplicationRequest](https://apis.io/schemas/mtn-group/mtn-group-application-request/)
 - [ApplicationResponse](https://apis.io/schemas/mtn-group/mtn-group-application-response/)
 - [AppliedCustomerBillingRate](https://apis.io/schemas/mtn-group/mtn-group-applied-customer-billing-rate/)
+- [assetDetailsResponse](https://apis.io/schemas/mtn-group/mtn-group-asset-details-response/)
 - [AuthResponse](https://apis.io/schemas/mtn-group/mtn-group-auth-response/)
 - [ayoSummaryResponse](https://apis.io/schemas/mtn-group/mtn-group-ayo-summary-response/)
 - [BalanceTopUpRequest](https://apis.io/schemas/mtn-group/mtn-group-balance-top-up-request/)
 - [BalanceTopUpResponse](https://apis.io/schemas/mtn-group/mtn-group-balance-top-up-response/)
 - [BalanceTransferBody](https://apis.io/schemas/mtn-group/mtn-group-balance-transfer-body/)
 - [bankDetails](https://apis.io/schemas/mtn-group/mtn-group-bank-details/)
-- [BasicKYCRequestData](https://apis.io/schemas/mtn-group/mtn-group-basic-kycrequest-data/)
-- [BokuCallback](https://apis.io/schemas/mtn-group/mtn-group-boku-callback/)
-- [BokuCallbackResponse](https://apis.io/schemas/mtn-group/mtn-group-boku-callback-response/)
-- …and 148 more published on APIs.io
+- …and 260 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -364,7 +364,7 @@ The permissions the API asks for.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.mtn.com/)
+- [Website](https://www.mtn.com)
 - [Documentation](https://developers.mtn.com/getting-started)
 - [Getting started](https://developers.mtn.com/getting-started)
 - [API reference](https://developers.mtn.com/products)
